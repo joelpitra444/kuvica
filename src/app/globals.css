@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.layout-width {
+	@apply max-w-6xl max-lg:max-w-4xl mx-auto px-10 max-lg:px-5 w-full;
+}
+
+.primary-btn {
+	@apply text-sm flex gap-2 items-center text-white font-semibold justify-center border border-primary/0 hover:border-primary hover:bg-transparent hover:text-primary bg-primary rounded-lg px-6 max-lg:px-4 py-2.5  transition-colors duration-300;
+}
+
+.secondary-btn {
+	@apply text-sm rounded-lg px-6 py-2.5 border border-primary/0 border-primary hover:bg-primary hover:text-white text-primary font-semibold transition-colors duration-300 max-lg:text-sm;
+}
+
+.third-btn {
+	@apply bg-white rounded-xl hover:text-white border border-white hover:bg-transparent transition-colors duration-300;
+}
+
+.nav-link {
+	@apply hover:text-primary transition-all max-w-28 w-fit duration-300 text-center max-lg:text-sm;
+}
+
+.content {
+	@apply flex items-center justify-center w-full py-12 max-lg:py-6;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+	@apply bg-primary h-10 w-10 rounded-full flex items-center justify-center absolute z-40 top-[48%] mx-5 hover:bg-primary/80 cursor-pointer;
+}
+
+.swiper-button-next-categories,
+.swiper-button-prev-categories {
+	@apply bg-white h-full w-12  rounded-md flex items-center justify-center hover:bg-white/80 cursor-pointer text-black;
+}
+
+.swiper-button-disabled {
+	@apply opacity-50 cursor-not-allowed;
+}
+
+.ais-SearchBox {
+	@apply w-full max-w-6xl rounded-md;
+}

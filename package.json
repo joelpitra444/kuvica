@@ -1,0 +1,40 @@
+{
+  "name": "kuvica",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "@meilisearch/instant-meilisearch": "^0.25.0",
+    "antd": "^5.24.0",
+    "dotenv": "^16.4.7",
+    "gsap": "^3.12.7",
+    "instantsearch.css": "^8.5.1",
+    "meilisearch": "^0.48.2",
+    "next": "15.1.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-icons": "^5.4.0",
+    "react-instantsearch": "^7.15.3",
+    "react-instantsearch-nextjs": "^0.4.4",
+    "swiper": "^11.2.2",
+    "use-debounce": "^10.0.4"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.1.6",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5",
+    "yarn": "^1.22.22"
+  }
+}
